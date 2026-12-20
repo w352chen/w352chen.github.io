@@ -221,7 +221,7 @@
           <button class="filter-btn" data-filter="journal">Journal</button>
           <button class="filter-btn" data-filter="poster wip">Workshops / Posters / WIP</button>
         </div> -->
-        <div class="research-section" data-type="paper">
+        <div class="research-section" data-type="conference proceeding">
           <div class="research-paper">
             <img src="images/CHI27.png" alt="ACM CHI" class="paper-image" />
             <div class="paper-content">
@@ -245,7 +245,7 @@
           </div>
         </div> 
 
-        <div class="research-section" data-type="paper">
+        <div class="research-section" data-type="conference proceeding">
           <div class="research-paper">
             <img src="images/CHI27.png" alt="ACM CHI" class="paper-image" />
             <div class="paper-content">

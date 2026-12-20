@@ -221,8 +221,54 @@
           <button class="filter-btn" data-filter="journal">Journal</button>
           <button class="filter-btn" data-filter="poster wip">Workshops / Posters / WIP</button>
         </div> -->
+        <div class="research-section" data-type="paper">
+          <div class="research-paper">
+            <img src="images/CHI27.png" alt="ACM CHI" class="paper-image" />
+            <div class="paper-content">
+              <span class="paper-type-badge conference">Paper</span>
+              <h5 class="paper-title">
+                Code Cut: Using a Video Editing Analogy for Iterative AI-Assisted Software Development
+              </h5>
+              <p><strong>Helen Weixu Chen</strong>, Fanny Chevalier, and Daniel Vogel</p>
+              <p class="paper-abstract">
+                <strong>Abstract:</strong> AI agents can write code, but developers need to coordinate evolving features across prompts, plans, code inspection, and versions. 
+                Using a technology probe called Code Cut, we explore how video-editing-inspired interactions and a supporting architecture can provide a persistent representation for organizing and revising AI-powered software development. 
+                The approach represents features as clips on a timeline: clip length controls implementation scope, effects configure implementation properties, and tracks preserve alternative directions. 
+                In an exploratory study (N=20) comparing Code Cut with a conventional AI coding agent, Code Cut was associated with shorter completion times for initial construction and commenting tasks, and more favourable ratings for several revision and exploration activities. 
+                Participants generally found the analogy intuitive, although direct manipulation became restrictive for fine-grained or cross-feature changes. 
+                Our work illustrates how interaction analogies can inform new ways of reasoning about and co-creating software with AI.
+                (To appear in CHI 2027)
+                <!-- <a target="_blank" href="https://doi.org/10.1145/3830397.3841823">DOI</a>  -->
+                <!-- <a target="_blank" href="https://drive.google.com/file/d/1C2wIjFDhmvsvIXWPhzFU4dHUM3DeDsPO/view?usp=sharing">Poster Demo</a> -->
+              </p>
+            </div>
+          </div>
+        </div> 
 
-         <div class="research-section" data-type="poster">
+        <div class="research-section" data-type="paper">
+          <div class="research-paper">
+            <img src="images/CHI27.png" alt="ACM CHI" class="paper-image" />
+            <div class="paper-content">
+              <span class="paper-type-badge conference">Paper</span>
+              <h5 class="paper-title">
+                Introducing Friction to Foster Mindful Chat-Based Human-LLM Interaction
+              </h5>
+              <p>Jingchao Fang, Enrico Al Madani, <strong>Helen Weixu Chen</strong>, Katy Ilonka Gero, Lev Tankelevitch, and Mina Lee</p>
+              <p class="paper-abstract">
+                <strong>Abstract:</strong> Large language models (LLMs) have become a go-to place for instant help and task delegation, raising concerns about mindless LLM use and its downstream consequences, such as overreliance and deskilling. 
+                We explore friction as a lightweight intervention that interrupts seamless human-LLM interaction, fostering mindfulness during prompting, response reading, and content incorporation. 
+                In two studies (total N=26), we introduce friction as a technology probe in LLM-assisted writing, while giving participants full freedom to apply or remove it. 
+                We find that, despite making writing more effortful, participants apply and appropriate it to serve their own interpretations of mindful LLM use, which impacts their prompting strategies, cognitive processing patterns, and response incorporation behaviors. 
+                We discuss considerations in designing friction for LLM use, where goals of friction application are user-defined and context-dependent, and suggest pathways toward customizable friction that support diverse mindfulness goals.
+                (To appear in CHI 2027)
+                <!-- <a target="_blank" href="https://doi.org/10.1145/3830397.3841823">DOI</a>  -->
+                <!-- <a target="_blank" href="https://drive.google.com/file/d/1C2wIjFDhmvsvIXWPhzFU4dHUM3DeDsPO/view?usp=sharing">Poster Demo</a> -->
+              </p>
+            </div>
+          </div>
+        </div> 
+         
+        <div class="research-section" data-type="poster">
           <div class="research-paper">
             <img src="images/UIST26light.jpeg" alt="ACM UIST" class="paper-image" />
             <div class="paper-content">
@@ -238,7 +284,6 @@
                 In a within-subject study with 24 participants, these probes increased workload and task duration compared with a conventional AI chatbot baseline, while also increasing perceived ownership and recall of participants’ own writing. 
                 However, their effects were uneven. Interaction logs and interviews suggest that friction was most useful when added effort redirected users toward task-relevant decisions, such as decomposing the writing task, specifying intent, or assembling ideas themselves. 
                 It was less useful when users treated the constraint as a rule to satisfy, tried to restore a normal chatbot workflow, or shifted effort toward managing the interface.
-                (To appear in UIST 2026)
                 <a target="_blank" href="https://doi.org/10.1145/3830397.3841823">DOI</a> 
                 <a target="_blank" href="https://drive.google.com/file/d/1C2wIjFDhmvsvIXWPhzFU4dHUM3DeDsPO/view?usp=sharing">Poster Demo</a>
               </p>

@@ -225,7 +225,7 @@
           <div class="research-paper">
             <img src="images/CHI27.png" alt="ACM CHI" class="paper-image" />
             <div class="paper-content">
-              <span class="paper-type-badge conference">Paper</span>
+              <span class="paper-type-badge conference">Conference Proceeding</span>
               <h5 class="paper-title">
                 Code Cut: Using a Video Editing Analogy for Iterative AI-Assisted Software Development
               </h5>
@@ -249,7 +249,7 @@
           <div class="research-paper">
             <img src="images/CHI27.png" alt="ACM CHI" class="paper-image" />
             <div class="paper-content">
-              <span class="paper-type-badge conference">Paper</span>
+              <span class="paper-type-badge conference">Conference Proceeding</span>
               <h5 class="paper-title">
                 Introducing Friction to Foster Mindful Chat-Based Human-LLM Interaction
               </h5>

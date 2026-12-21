@@ -1,215 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <title>Helen Weixu Chen</title>
-  <!-- <link rel="icon" type="image/png" href="images/UniversityOfWaterloo_logo_vert_rgb.png"> -->
-  <style>
-    /* Ensure the page takes up the full viewport height */
-    html, body {
-      height: 100%;
-      margin: 0;
-      padding: 0;
-    }
-
-    /* Flexbox layout for the body */
-    body {
-      display: flex;
-      flex-direction: column;
-    }
-
-    /* Main content should expand to take available space */
-    .content {
-      flex: 1;
-    }
-
-    /* Footer styles */
-    .footer {
-      text-align: center; /* Center the text */
-      background-color: #f4f4f4; /* Light gray background */
-      color: #007bff; /* Blue text */
-      border-top: 1px solid #ddd; /* Subtle border for separation */
-      font-size: 14px; /* Font size for text */
-      height: 40px; /* Fixed height for consistency */
-      display: flex; /* Use Flexbox */
-      justify-content: center; /* Center horizontally */
-      align-items: center; /* Center vertically */
-      padding-top: 15px; /* Add slight padding at the top */
-    }
-    
-    /* Navbar and other elements */
-    .navbar-brand, .nav-link {
-      color: #007bff !important;
-    }
-
-    .nav-link.active {
-      font-weight: bold;
-      color: #0056b3 !important; /* Optional: darker color for active links */
-    }
-
-    .profile-image {
-      width: 100%;
-      max-width: 220px;
-      display: block;
-      margin: 0 auto;
-    }
-
-    .about-section {
-      padding-top: 20px;
-      display: flex;
-      align-items: center;
-    }
-
-    .about-text {
-      margin-left: 30px;
-    }
-
-    .container {
-      max-width: 960px;
-      margin: auto;
-    }
-
-    @media (min-width: 768px) {
-      .about-section {
-        justify-content: center;
-      }
-    }
-
-    .social-links {
-      display: flex;
-      gap: 22px;
-      align-items: center;
-      flex-wrap: wrap;
-      margin-top: 6px;
-    }
-    .social-icon {
-      position: relative;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      color: #007bff;
-      font-size: 1.15em;
-      text-decoration: none;
-      transition: color 0.2s;
-    }
-    .social-icon:hover {
-      color: #0056b3;
-    }
-    .social-label {
-      font-size: 0.95rem;
-      font-weight: 500;
-    }
-    .social-icon::after {
-      content: attr(data-tooltip);
-      position: absolute;
-      bottom: calc(100% + 7px);
-      left: 50%;
-      transform: translateX(-50%);
-      background: #333;
-      color: #fff;
-      font-size: 0.6em;
-      white-space: nowrap;
-      padding: 3px 8px;
-      border-radius: 4px;
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.15s;
-    }
-    .social-icon:hover::after {
-      opacity: 1;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Helen Weixu Chen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css">
 </head>
 <body>
-  <!-- Navbar -->
-  <nav class="navbar navbar-expand-md navbar-light bg-light">
-    <div class="container">
-      <a class="navbar-brand" href="#">Helen Weixu Chen</a>
-      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav">
-          <li class="nav-item">
-            <a class="nav-link active" href="personal.shtml" id="home">Home</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="teaching.shtml" id="teaching">Teaching</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="research.shtml" id="research">Research</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="portfolio.shtml" id="portfolio">Portfolio</a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </nav>
+<header class="site-header home">
 
-  <!-- Main content -->
-  <div class="content">
-    <div class="container about-section">
-      <!-- <img src="images/head.jpg" alt="Helen Weixu Chen" class="profile-image" width="350" height="230"> -->
-      <div class="about-text">
-        <h3>About</h3>
-        <p>
-          I am a Master's student in the HCI Lab at the University of Waterloo. I also completed my undergraduate degree in Computer Science at Waterloo, after transferring from Recreation and Leisure Studies.
-        </p>
-        <p>
-          My research lies at the intersection of Human-Computer Interaction (HCI), Artificial Intelligence (AI), and Computer Science Education. 
-          I study how people can maintain agency, control, and cognitive engagement when working with AI. 
-          My recent work focuses on two areas: rethinking how developers interact with coding agents in software development, 
-          and designing friction-based interactions that encourage users to critically engage with AI-generated outputs.
-          Outside of research, I enjoy karate, cycling, and traveling.
-        </p>
-        <p>
-          You are welcome to <a href="mailto:w352chen@uwaterloo.ca">email</a> me if you have questions about undergraduate application, internal transfer to CS, or co-op job applications. I have gotten so much love and care through my life journey, and this is my way of giving back.
-        </p>
-        <div class="social-links">
-          <a href="https://drive.google.com/file/d/1mbm1UMho9LKm0pZjF5j94M60Eym27gCu/view?usp=sharing" target="_blank" class="social-icon" data-tooltip="CV">
-            <i class="fas fa-file-lines"></i><span class="social-label">CV</span>
-          </a>
-          <a href="mailto:w352chen@uwaterloo.ca" class="social-icon" data-tooltip="Email">
-            <i class="fas fa-envelope"></i><span class="social-label">Email</span>
-          </a>
-          <a href="https://scholar.google.com/citations?user=pT9OuusAAAAJ&hl=en" target="_blank" class="social-icon" data-tooltip="Google Scholar">
-            <i class="fab fa-google-scholar"></i><span class="social-label">Google Scholar</span>
-          </a>
-        </div>
-      </div>
-    </div>
-  </div>
+<nav class="site-nav" aria-label="Main">
+<a class="nav-link" href="index.html" aria-current="page">Home</a>
+<a class="nav-link" href="research.shtml">Research</a>
+<a class="nav-link" href="teaching.shtml">Teaching</a>
+<a class="nav-link" href="portfolio.shtml">Portfolio</a>
+</nav>
+</header>
+<div class="wrap home-grid">
+<aside class="profile">
+<img class="portrait" src="images/headshot-straight.jpg" alt="Helen Weixu Chen" width="220" height="275">
+<h1 class="profile-name">Helen Weixu Chen</h1>
+<p class="profile-role">MMath Student @ UWaterloo</p>
+<ul class="profile-links">
+<li><a href="mailto:w352chen@uwaterloo.ca"><i class="fa-regular fa-envelope icon icon-mail" aria-hidden="true"></i>w352chen@uwaterloo.ca</a></li>
+<li><a href="https://scholar.google.com/citations?user=pT9OuusAAAAJ&hl=en" target="_blank" rel="noopener"><i class="ai ai-google-scholar icon icon-gs" aria-hidden="true"></i>Google Scholar</a></li>
+<li><a href="https://www.semanticscholar.org/author/Helen-Weixu-Chen/2346160082" target="_blank" rel="noopener"><i class="ai ai-semantic-scholar icon icon-ss" aria-hidden="true"></i>Semantic Scholar</a></li>
+</ul>
+</aside>
+<main class="home-main">
+<p class="lead">Hi, I am Helen, a Master’s student at the <a href="https://uwaterloo.ca/" target="_blank" rel="noopener">University of Waterloo</a> 
+    working with <a href="https://www.nonsequitoria.com/" target="_blank" rel="noopener">Dr. Daniel Vogel</a>. 
+    I also completed my bachelor’s degree in Computer Science at Waterloo, after transferring from Recreation and Leisure Studies. 
+    <!-- You are welcome to <a href="mailto:w352chen@uwaterloo.ca">email</a> me if you have questions about undergraduate application, internal transfer to CS, or co-op job applications.  -->
+     Outside of research, I enjoy karate, cycling, and traveling.</p>
+<h2 class="label">Research Interest</h2>
+<p class="lead">My research centres on human–AI interaction, with a focus on <strong>human agency</strong>, <strong>intent alignment</strong>, and <strong>cognitive
+engagement</strong>. 
+I explore interaction paradigms that support the expression, formation, and evolution
+of human intentions, investigate adaptive AI assistance that responds to users’ cognitive needs,
+and examine the long-term effects of AI use. 
+My goal is to design AI systems that help people achieve their goals while strengthening their own capabilities.</p>
+<h2 class="label spaced">Recent News</h2>
+<ul class="news" tabindex="0" aria-label="Recent news, scrollable">
+<li><span class="news-date">2026/12:</span> Excited to share that two papers have been conditionally accepted to CHI’27!</li>
+<li><span class="news-date">2026/11:</span> One of my reviews was nominated for Special Recognition for Outstanding Reviews at CHI’27.</li>
+<li><span class="news-date">2026/11:</span> Attended UIST'26 in Detroit, USA, to present our work on <a class="paper-link" href="https://doi.org/10.1145/3830397.3841823" target="_blank" rel="noopener">design friction for writing with AI chatbots</a>.</li>
+<li><span class="news-date">2026/09:</span> Grateful to receive the UIST’26 Travel Scholarship.</li>
+<li><span class="news-date">2026/08:</span> Our poster on <a class="paper-link" href="https://doi.org/10.1145/3830397.3841823" target="_blank" rel="noopener">design friction for writing with AI chatbots</a> has been accepted to UIST’26!</li>
+<li><span class="news-date">2026/08:</span> Received the Women in Mathematics Mentorship Award from the University of Waterloo.</li>
+<li><span class="news-date">2026/07:</span> Excited to serve as an <a class="paper-link" href="https://conferences.graphicsinterface.org/2027/organizers/" target="_blank" rel="noopener">Accessibility and EDI Chair</a> for GI’27!</li>
+<li><span class="news-date">2026/07:</span> Our paper on <a class="paper-link" href="https://doi.org/10.1145/3834566" target="_blank" rel="noopener">self-created versus instructor-provided cheat sheets</a> has been accepted for publication in ACM TOCE!</li>
+</ul>
+</main>
+</div>
+<footer class="site-footer"><div class="wrap">Last update: 2026/12. Template adapted from <a href="https://xinyu-shi.github.io/" target="_blank" rel="noopener">Xinyu Shi</a>’s.</div></footer>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <p>© Helen Weixu Chen 2026</p>
-  </footer>
-
-  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
-  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
-  <script>
-    // Dynamically add the "active" class to the current page
-    document.addEventListener("DOMContentLoaded", function () {
-      const navLinks = document.querySelectorAll(".nav-link");
-      const currentPage = window.location.href;
-
-      navLinks.forEach((link) => {
-        if (currentPage.includes(link.getAttribute("href"))) {
-          link.classList.add("active");
-        }
-      });
-    });
-  </script>
 </body>
 </html>
-
-
-
-
-
-
